@@ -1,0 +1,49 @@
+/* Load assets/claude-tokens.css or the host's token mapping first. */
+.nc-button, .nc-input {
+  box-sizing: border-box;
+  min-height: var(--admin-height-control);
+  padding: var(--admin-space-2) var(--admin-space-3);
+  border: 1px solid var(--admin-color-border-strong);
+  border-radius: var(--admin-radius-control);
+  font: inherit;
+  color: var(--admin-color-text);
+  background: var(--admin-color-bg-surface);
+}
+.nc-button { cursor: pointer; }
+.nc-button.nc-primary {
+  border-color: transparent;
+  color: var(--admin-color-on-primary);
+  background: var(--admin-color-primary);
+}
+.nc-button.nc-outline { background: transparent; }
+.nc-button:enabled:hover { background: var(--admin-color-bg-hover); }
+.nc-button.nc-primary:enabled:hover { background: var(--admin-color-primary-hover); }
+.nc-button:disabled, .nc-input:disabled { cursor: not-allowed; opacity: .6; }
+.nc-field, .nc-card { display: grid; min-width: 0; gap: var(--admin-space-2); }
+.nc-input { min-width: 0; width: 100%; }
+.nc-input[aria-invalid="true"] { border-color: var(--admin-color-danger); }
+.nc-field small { color: var(--admin-color-text-secondary); }
+.nc-field [role="alert"] { border-inline-start: 3px solid var(--admin-color-danger); padding-inline-start: var(--admin-space-2); }
+.nc-card {
+  padding: var(--admin-space-4);
+  gap: var(--admin-space-4);
+  border: 1px solid var(--admin-color-border);
+  border-radius: var(--admin-radius-surface);
+  background: var(--admin-color-bg-surface);
+}
+.nc-badge {
+  justify-self: start;
+  padding: var(--admin-space-1) var(--admin-space-2);
+  background: var(--admin-color-primary-subtle);
+  border-radius: var(--admin-radius-tag);
+  color: var(--admin-color-text);
+  font-size: .875em;
+}
+.nc-divider { display: flex; align-items: center; gap: var(--admin-space-3); }
+.nc-rule, .nc-divider::before, .nc-divider::after {
+  content: "";
+  flex: 1;
+  border: 0;
+  border-top: 1px solid var(--admin-color-border);
+}
+.nc-rule { margin: 0; width: 100%; }

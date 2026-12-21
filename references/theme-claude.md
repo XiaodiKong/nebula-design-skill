@@ -24,6 +24,7 @@
 | 边框 | `#E6DFD8` |
 
 实现时使用 [assets/claude-tokens.css](../assets/claude-tokens.css)。
+React 项目可参考[按钮、输入框、卡片、标签与分隔线](../examples/claude-react/README.md)。
 
 ## 字体
 

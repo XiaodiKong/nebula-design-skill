@@ -33,6 +33,7 @@ AuraSearch 不再只是主题色配置，而是一套可独立运行、复制和
 快速入口：
 
 - [查看 AuraSearch 独立模板源码](demo/aurasearch/)
+- [Claude 主题 React 控件和表单示例](examples/claude-react/README.md)
 - [查看 AuraSearch 主题设计规范](references/theme-aurasearch.md)
 - [查看完整独立主题交付标准](references/standalone-theme-implementation.md)
 
