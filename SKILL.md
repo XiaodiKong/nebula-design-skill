@@ -48,6 +48,7 @@ description: Design, implement, review, and optimize frontend product experience
 - 产品应用选择 Notion：读取 [references/theme-notion.md](references/theme-notion.md)。
 - 产品应用选择 Linear：读取 [references/theme-linear.md](references/theme-linear.md)。
 - 产品应用选择 Claude：读取 [references/theme-claude.md](references/theme-claude.md)。
+- 用户明确要求「Claude 经典版」或 `claude-frontend-style` 时，使用[经典版组件和排版规范](references/claude-classic/references/design-system.md)，按[开发规范第 10 节](references/claude-classic/references/development-standards.md#10-自检清单)复核。保留现有项目约定，不将经典版色板与常规 Claude 主题令牌混用。独立安装见[经典版说明](references/claude-classic/README.md)。
 - 产品应用选择 OpenCode AI：读取 [references/theme-opencode.md](references/theme-opencode.md)。
 - 产品应用选择 Palantir：读取 [references/theme-palantir.md](references/theme-palantir.md)。
 - 产品应用选择 Clarity：使用 [references/visual-system.md](references/visual-system.md) 中的 Clarity 规则。
